@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-10T16:53:08Z",
+  "title": "Design System: Marius for Obsidian",
+  "extensions": {
+    "colorMeta": {
+      "cream-paper": {
+        "role": "neutral",
+        "displayName": "Cream Paper",
+        "canonical": "#FCFAF8",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#272625",
+          "#464543",
+          "#676664",
+          "#8A8987",
+          "#AFADAC",
+          "#CFCDCB",
+          "#F0EEEC"
+        ]
+      },
+      "parchment": {
+        "role": "neutral",
+        "displayName": "Parchment",
+        "canonical": "#F8F5F1",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#282624",
+          "#474542",
+          "#686663",
+          "#8B8985",
+          "#B0ADAA",
+          "#D0CDC9",
+          "#F1EEEA"
+        ]
+      },
+      "oatmeal": {
+        "role": "neutral",
+        "displayName": "Oatmeal",
+        "canonical": "#F2ECE3",
+        "tonalRamp": [
+          "#0D0B08",
+          "#292622",
+          "#48443F",
+          "#6A655E",
+          "#8E8880",
+          "#B3ADA5",
+          "#D3CDC4",
+          "#F4EEE5"
+        ]
+      },
+      "sidebar-sand": {
+        "role": "neutral",
+        "displayName": "Sidebar Sand",
+        "canonical": "#EEE7DD",
+        "tonalRamp": [
+          "#0D0B07",
+          "#292621",
+          "#49443E",
+          "#6B655D",
+          "#8E887F",
+          "#B4ADA3",
+          "#D3CDC3",
+          "#F4EDE3"
+        ]
+      },
+      "tan-border": {
+        "role": "neutral",
+        "displayName": "Tan Border",
+        "canonical": "#E4D7C3",
+        "tonalRamp": [
+          "#0F0A04",
+          "#2C251B",
+          "#4C4437",
+          "#6F6454",
+          "#938775",
+          "#B9AC99",
+          "#D9CCB8",
+          "#FAEDD8"
+        ]
+      },
+      "faint-latte": {
+        "role": "neutral",
+        "displayName": "Faint Latte",
+        "canonical": "#B79D7B",
+        "tonalRamp": [
+          "#130900",
+          "#312410",
+          "#53422A",
+          "#786245",
+          "#9E8563",
+          "#C4A987",
+          "#E4C9A6",
+          "#FFEAC6"
+        ]
+      },
+      "muted-cocoa": {
+        "role": "neutral",
+        "displayName": "Muted Cocoa",
+        "canonical": "#836B49",
+        "tonalRamp": [
+          "#130900",
+          "#312410",
+          "#534229",
+          "#786244",
+          "#9E8562",
+          "#C3A986",
+          "#E4C9A4",
+          "#FFEAC4"
+        ]
+      },
+      "brownie-text": {
+        "role": "neutral",
+        "displayName": "Brownie Text",
+        "canonical": "#593E22",
+        "tonalRamp": [
+          "#140801",
+          "#332312",
+          "#56402B",
+          "#7B6046",
+          "#A18365",
+          "#C7A789",
+          "#E8C7A7",
+          "#FFE8C7"
+        ]
+      },
+      "espresso-heading": {
+        "role": "neutral",
+        "displayName": "Espresso Heading",
+        "canonical": "#432E14",
+        "tonalRamp": [
+          "#120901",
+          "#312414",
+          "#53412D",
+          "#776249",
+          "#9D8468",
+          "#C3A98C",
+          "#E3C9AB",
+          "#FFE9CB"
+        ]
+      },
+      "tan-accent": {
+        "role": "primary",
+        "displayName": "Tan Accent",
+        "canonical": "#9D8062",
+        "tonalRamp": [
+          "#140801",
+          "#332312",
+          "#55412B",
+          "#7A6147",
+          "#A08365",
+          "#C6A889",
+          "#E7C8A8",
+          "#FFE8C7"
+        ]
+      },
+      "night-cocoa": {
+        "role": "neutral",
+        "displayName": "Night Cocoa",
+        "canonical": "#2E261F",
+        "tonalRamp": [
+          "#0E0A07",
+          "#2B2521",
+          "#4A443E",
+          "#6D645D",
+          "#91877F",
+          "#B6ACA3",
+          "#D6CCC2",
+          "#F7ECE3"
+        ]
+      },
+      "deep-brownie": {
+        "role": "neutral",
+        "displayName": "Deep Brownie",
+        "canonical": "#26211C",
+        "tonalRamp": [
+          "#0D0B08",
+          "#292622",
+          "#494440",
+          "#6A6560",
+          "#8E8882",
+          "#B3ADA6",
+          "#D3CCC6",
+          "#F4EDE6"
+        ]
+      },
+      "night-border": {
+        "role": "neutral",
+        "displayName": "Night Border",
+        "canonical": "#3B3026",
+        "tonalRamp": [
+          "#0F0A06",
+          "#2C251F",
+          "#4C433B",
+          "#6F645A",
+          "#94867B",
+          "#B9AB9F",
+          "#D9CBBE",
+          "#FAECDF"
+        ]
+      },
+      "muted-biscuit": {
+        "role": "neutral",
+        "displayName": "Muted Biscuit",
+        "canonical": "#AB916D",
+        "tonalRamp": [
+          "#130900",
+          "#32240F",
+          "#544228",
+          "#786243",
+          "#9E8561",
+          "#C4A985",
+          "#E5C9A3",
+          "#FFEAC3"
+        ]
+      },
+      "biscuit-text": {
+        "role": "neutral",
+        "displayName": "Biscuit Text",
+        "canonical": "#D7C0A3",
+        "tonalRamp": [
+          "#120902",
+          "#302415",
+          "#51422F",
+          "#75634B",
+          "#9B856A",
+          "#C0AA8E",
+          "#E1CAAC",
+          "#FFEACC"
+        ]
+      },
+      "cream-heading": {
+        "role": "neutral",
+        "displayName": "Cream Heading",
+        "canonical": "#EBDAC6",
+        "tonalRamp": [
+          "#100A04",
+          "#2D251B",
+          "#4E4336",
+          "#716454",
+          "#968674",
+          "#BBAB98",
+          "#DCCBB7",
+          "#FDECD7"
+        ]
+      },
+      "dark-accent": {
+        "role": "primary",
+        "displayName": "Dark Accent",
+        "canonical": "#4E3E2D",
+        "tonalRamp": [
+          "#110A04",
+          "#2E241A",
+          "#4F4235",
+          "#736353",
+          "#988673",
+          "#BDAA97",
+          "#DECAB6",
+          "#FFEBD6"
+        ]
+      },
+      "cherry-red": {
+        "role": "tertiary",
+        "displayName": "Cherry Red",
+        "canonical": "#BF3F36",
+        "tonalRamp": [
+          "#260000",
+          "#500002",
+          "#7C1D18",
+          "#AC3A31",
+          "#DB594E",
+          "#FF7F71",
+          "#FFA090",
+          "#FFC1B0"
+        ]
+      },
+      "burnt-orange": {
+        "role": "tertiary",
+        "displayName": "Burnt Orange",
+        "canonical": "#D75C28",
+        "tonalRamp": [
+          "#260000",
+          "#4F0300",
+          "#7B2100",
+          "#AA3E08",
+          "#D95E2B",
+          "#FF8453",
+          "#FFA573",
+          "#FFC693"
+        ]
+      },
+      "honey-yellow": {
+        "role": "tertiary",
+        "displayName": "Honey Yellow",
+        "canonical": "#D79719",
+        "tonalRamp": [
+          "#1C0300",
+          "#401C00",
+          "#663900",
+          "#8F5900",
+          "#B97B00",
+          "#E1A029",
+          "#FFC052",
+          "#FFE175"
+        ]
+      },
+      "moss-green": {
+        "role": "tertiary",
+        "displayName": "Moss Green",
+        "canonical": "#329562",
+        "tonalRamp": [
+          "#001202",
+          "#003115",
+          "#00542F",
+          "#1D784C",
+          "#3D9F6B",
+          "#66C58F",
+          "#87E6AE",
+          "#A7FFCE"
+        ]
+      },
+      "harbour-blue": {
+        "role": "tertiary",
+        "displayName": "Harbour Blue",
+        "canonical": "#22729B",
+        "tonalRamp": [
+          "#000D1E",
+          "#002A42",
+          "#0C4B69",
+          "#286D92",
+          "#4692BD",
+          "#6CB8E4",
+          "#8CD8FF",
+          "#ADFAFF"
+        ]
+      },
+      "plum-purple": {
+        "role": "tertiary",
+        "displayName": "Plum Purple",
+        "canonical": "#744596",
+        "tonalRamp": [
+          "#140122",
+          "#331647",
+          "#55326F",
+          "#7A509A",
+          "#A171C6",
+          "#C796EE",
+          "#E7B5FF",
+          "#FFD6FF"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "Body",
+        "purpose": "Note text."
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Semibold at every level."
+      },
+      "ui": {
+        "displayName": "Interface",
+        "purpose": "Menus, tabs, settings."
+      },
+      "ui-small": {
+        "displayName": "Interface small",
+        "purpose": "Compact UI text."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Inline code and blocks."
+      }
+    },
+    "shadows": [
+      {
+        "name": "small",
+        "value": "0 1px 2px rgba(0,0,0,.028), 0 3.4px 6.7px rgba(0,0,0,.042), 0 15px 30px rgba(0,0,0,.07)",
+        "purpose": "Default raised surface (light)."
+      },
+      {
+        "name": "large",
+        "value": "0 1.8px 7.3px rgba(0,0,0,.091), 0 6.3px 24.7px rgba(0,0,0,.132), 0 30px 90px rgba(0,0,0,.22)",
+        "purpose": "Larger surface (light)."
+      },
+      {
+        "name": "slide-out",
+        "value": "8px 7px 21px -4px rgba(0,0,0,.12)",
+        "purpose": "Ribbon slide-out and floating status bar (light; .35 in dark)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "slide-up",
+        "value": "0.3s, rises with slight overshoot",
+        "purpose": "Popups."
+      },
+      {
+        "name": "slide-up-alt",
+        "value": "0.335s",
+        "purpose": "Alternate popups."
+      },
+      {
+        "name": "slide-down",
+        "value": "0.4s",
+        "purpose": "Pull-downs."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Floating Status Bar",
+      "kind": "custom",
+      "refersTo": "floating-status-bar",
+      "description": "A pill on the sand surface inset from the window edge; half opacity until hovered.",
+      "html": "<div class=\"ds-wrap\"><div class=\"ds-pill\"><span>Ln 12, Col 4</span><span>1,284 words</span></div></div>",
+      "css": ".ds-wrap{padding:24px;background:#F8F5F1}.ds-pill{display:inline-flex;gap:14px;padding:6px 14px;border-radius:999px;background:#F2ECE3;color:#B79D7B;font:450 12px/1.2 'SN Pro',Inter,system-ui,sans-serif;box-shadow:8px 7px 21px -4px rgba(0,0,0,.12);opacity:.5;transition:opacity .2s}.ds-pill:hover{opacity:1;color:#836B49}"
+    },
+    {
+      "name": "Heading",
+      "kind": "custom",
+      "refersTo": "heading",
+      "description": "Semibold in the espresso heading colour on the parchment page.",
+      "html": "<div class=\"ds-page\"><h1>A warm study</h1><p>Body text in brownie, 450 weight, with the note pane leading.</p></div>",
+      "css": ".ds-page{padding:24px 28px;background:#F8F5F1;width:360px}.ds-page h1{margin:0 0 8px;font:650 28px/1.2 'SN Pro',Inter,system-ui,sans-serif;color:#432E14}.ds-page p{margin:0;font:450 15px/1.6 'SN Pro',Inter,system-ui,sans-serif;color:#593E22}"
+    },
+    {
+      "name": "Semantic Swatches",
+      "kind": "chip",
+      "refersTo": "cherry-red",
+      "description": "The light-mode semantic set used for callouts and status.",
+      "html": "<div class=\"ds-sw\"><i style=\"background:#BF3F36\"></i><i style=\"background:#D75C28\"></i><i style=\"background:#D79719\"></i><i style=\"background:#329562\"></i><i style=\"background:#22729B\"></i><i style=\"background:#744596\"></i></div>",
+      "css": ".ds-sw{display:flex;gap:8px;padding:16px;background:#F8F5F1}.ds-sw i{width:28px;height:28px;border-radius:8px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Warm Study",
+    "overview": "A cosy study where the desk is the note pane. The whole palette is browns: parchment paper in light mode, cocoa and brownie in dark, and ink the colour of strong coffee. The sidebars and chrome sit back in sand and cocoa so the page you're writing on is the brightest, most contrasted thing in the room. Shadows are soft and layered, motion is a small bouncy slide, and nothing is stark.",
+    "keyCharacteristics": [
+      "Warm brown neutrals in both modes, every one tinted towards orange-brown (hue about 28 to 37)",
+      "One restrained accent, a dusty tan, that never competes with the writing",
+      "The note pane leads; sidebars, ribbon and status bar recede and float",
+      "Layered, soft shadows and a gentle bouncy popup motion",
+      "Variables first: Obsidian's variables are overridden rather than fought with selectors"
+    ],
+    "rules": [
+      {
+        "name": "The Warm Tint Rule",
+        "body": "Every neutral is tinted towards orange-brown. A cool or neutral grey breaks the room.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pane-Leads Rule",
+        "body": "The note pane is the highest-contrast surface. Sidebars and chrome are dimmer and lower in chroma so the eye lands on the writing first.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Embedded-Fonts Rule",
+        "body": "The theme embeds no fonts; it uses what Obsidian or the system provides, and Marius's own face is set in Obsidian.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft-Layers Rule",
+        "body": "Depth is ambient and layered, never a hard drop. Borders are for separating or lifting, and used on purpose.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every neutral warm: browns tinted towards orange.",
+      "Do keep the note pane the highest-contrast surface and let chrome recede.",
+      "Do override Obsidian's variables rather than chasing selectors, and audit against `app.css` after each Obsidian release.",
+      "Do keep Primary's whimsy when fixing bugs: the bounce, the pill, the soft layers.",
+      "Do edit `src/scss/` and rebuild; never edit `theme.css` or `Primary.css` directly."
+    ],
+    "donts": [
+      "Don't introduce cool or neutral greys, pure white or pure black.",
+      "Don't add hard drop shadows or high-chroma accents that fight the writing.",
+      "Don't embed fonts or add plugins for styling unless there is a clear reason.",
+      "Don't strip character to make a fix look \"cleaner\"."
+    ]
+  }
+}

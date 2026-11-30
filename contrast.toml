@@ -1,0 +1,169 @@
+# Contrast contract for Marius for Obsidian.
+#
+# Check:   contrast contrast.toml
+# Publish: contrast contrast.toml --write DESIGN.md   (the block between the contrast markers)
+#
+# Values are what theme.css resolves to (read with headless Chromium on Nov 23 2026),
+# not the Sass source, so calc() accents and colour-mix() are already worked out.
+# Links and dark text-accent re-read after their fix the same day.
+# Re-read them after changing a palette variable. Foreground names are the Obsidian
+# variables; backgrounds use short names, with the variable in the comment.
+#
+# Every [[require]] is a pairing the theme actually uses, with what it's for:
+#   text 4.5:1 · large 3:1 · ui 3:1 (icons, fills, borders that carry meaning) · decor (no floor)
+# A new token, or an old token in a new job, gets a [[require]] here before it ships.
+
+[modes.light.bg]
+page        = "#F8F5F1"                                # --background-primary (Parchment)
+page-alt    = "#F2ECE3"                                # --background-primary-alt (Oatmeal)
+sidebar     = "#EEE7DD"                                # --background-secondary (Sidebar Sand)
+field       = "#F2ECE3"                                # --background-modifier-form-field
+accent-fill = "#A4896E"                                # --interactive-accent (accent-1)
+tag         = { color = "#FFFFFF80", over = "page" }   # --tag-background
+highlight   = { color = "#FFBB0033", over = "page" }   # --text-highlight-bg
+
+[modes.light.fg]
+text-normal           = "#593E22"
+h1-color              = "#432E14"
+text-muted            = "#836B49"
+text-faint            = "#B79D7B"
+text-accent           = "#9D8062"
+link-color            = "#9A6304"
+link-external-color   = "#1A7A4F"
+tag-color             = "#22729B"
+text-on-accent        = "#FCFAF8"
+text-error            = "#BF3F36"
+text-warning          = "#D75C28"
+text-success          = "#329562"
+interactive-accent    = "#A4896E"
+background-modifier-border = "#E4D7C3"
+color-red             = "#CD4242"
+color-orange          = "#D58534"
+color-yellow          = "#DE9F0D"
+color-green           = "#4FAB77"
+color-cyan            = "#4CAEAA"
+color-blue            = "#3079B0"
+color-purple          = "#7D71C1"
+color-pink            = "#C7707D"
+
+[modes.dark.bg]
+page        = "#2E261F"                                # --background-primary (Night Cocoa)
+page-alt    = "#2A241E"                                # --background-primary-alt
+sidebar     = "#26211C"                                # --background-secondary (Deep Brownie)
+field       = "#211B17"                                # --background-modifier-form-field
+accent-fill = "#5A4533"                                # --interactive-accent (accent-1)
+tag         = { color = "#0000004D", over = "page" }   # --tag-background
+highlight   = { color = "#FFBB0033", over = "page" }   # --text-highlight-bg
+
+[modes.dark.fg]
+text-normal           = "#D7C0A3"
+h1-color              = "#EBDAC6"
+text-muted            = "#AB916D"
+text-faint            = "#917959"
+text-accent           = "#B59A7D"
+link-color            = "#E5AA1F"
+link-external-color   = "#2EA873"
+tag-color             = "#4197B9"
+text-on-accent        = "#EBDAC6"
+text-error            = "#F35044"
+text-warning          = "#DA5E16"
+text-success          = "#108454"
+interactive-accent    = "#5A4533"
+background-modifier-border = "#3B3026"
+color-red             = "#C04E4E"
+color-orange          = "#CB8035"
+color-yellow          = "#E1B243"
+color-green           = "#50C465"
+color-cyan            = "#46A9B4"
+color-blue            = "#3F89B0"
+color-purple          = "#7161C2"
+color-pink            = "#B46464"
+
+# ── Reading text ────────────────────────────────────────────────────────────
+
+[[require]]
+fg = "text-normal"
+bg = ["page", "page-alt", "sidebar", "field"]
+use = "text"
+why = "Note body, sidebars and inputs"
+
+[[require]]
+fg = "h1-color"
+bg = "page"
+use = "text"
+why = "Headings (every level uses this colour)"
+
+[[require]]
+fg = "text-muted"
+bg = ["page", "sidebar"]
+use = "text"
+why = "File explorer names, metadata, tab titles: read, not ornamental"
+
+[[require]]
+fg = "text-normal"
+bg = "highlight"
+use = "text"
+why = "==Highlighted== text"
+
+# ── Links and tags ──────────────────────────────────────────────────────────
+
+[[require]]
+fg = ["link-color", "link-external-color"]
+bg = "page"
+use = "text"
+why = "Internal (honey yellow) and external (green) links in the note"
+
+[[require]]
+fg = "tag-color"
+bg = "tag"
+use = "text"
+why = "#tags on their pill"
+
+# ── Accent ──────────────────────────────────────────────────────────────────
+
+[[require]]
+fg = "text-on-accent"
+bg = "accent-fill"
+use = "text"
+why = "Button and selected-item labels on the accent"
+
+[[require]]
+fg = "interactive-accent"
+bg = "page"
+use = "ui"
+why = "Checkbox fills, toggles, active controls"
+
+[[require]]
+fg = "text-accent"
+bg = ["page", "sidebar"]
+use = "text"
+why = "Focused-and-highlighted tab title"
+
+# ── Status ──────────────────────────────────────────────────────────────────
+
+[[require]]
+fg = ["text-error", "text-warning", "text-success"]
+bg = "page"
+use = "text"
+why = "Error, warning and success messages"
+
+[[require]]
+fg = ["color-red", "color-orange", "color-yellow", "color-green", "color-cyan", "color-blue", "color-purple", "color-pink"]
+bg = "page"
+use = "ui"
+why = "Callout icons and borders; the title text is text-normal"
+
+# ── Deliberately quiet ──────────────────────────────────────────────────────
+# DESIGN.md: lower contrast marks what matters less. On record, not enforced.
+
+[[require]]
+fg = "text-faint"
+bg = "page"
+use = "decor"
+why = "Line numbers, unresolved links, placeholders (WCAG wants 4.5 for placeholders: open question)"
+
+[[require]]
+fg = "background-modifier-border"
+bg = "page"
+use = "decor"
+why = "Dividers between panes; never the only cue for a control"

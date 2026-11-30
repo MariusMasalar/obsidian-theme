@@ -66,4 +66,7 @@ Obsidian's live stylesheet and JS are inside `/Applications/Obsidian.app/Content
 1. Edit `.scss` files in `src/scss/`
 2. Run build (or let watch mode do it)
 3. Test in Obsidian
-4. Commit working changes with descriptive messages
+4. If a colour changed or got a new job: refresh `contrast.toml` (see its header), run `contrast contrast.toml`, then `contrast contrast.toml --write DESIGN.md`
+5. Commit working changes with descriptive messages
+
+`/impeccable document` regenerates DESIGN.md. Keep its "Color contract" section and the `contrast:start`/`contrast:end` markers when it does.
