@@ -1853,13 +1853,13 @@ body.is-mobile {
   --link-unresolved-decoration-color: color-mix(in srgb, var(--link-unresolved-color) var(--link-decoration-opacity), transparent);
   --link-unresolved-color-hover: var(--color-l-gray-70);
   --link-unresolved-decoration-color-hover: color-mix(in srgb, var(--link-unresolved-color-hover) var(--link-decoration-opacity), transparent);
-  --link-color: var(--color-l-yellow-30);
+  --link-color: hsla(38, 95%, 31%, 1);
   --link-decoration-color: color-mix(in srgb, var(--link-color) var(--link-decoration-opacity), transparent);
-  --link-color-hover: var(--color-l-yellow-20);
+  --link-color-hover: var(--color-l-yellow-30);
   --link-decoration-color-hover: color-mix(in srgb, var(--link-color-hover) var(--link-decoration-opacity), transparent);
-  --link-external-color: var(--color-l-green-30);
+  --link-external-color: var(--color-l-green-40);
   --link-external-decoration-color: color-mix(in srgb, var(--link-external-color) var(--link-decoration-opacity), transparent);
-  --link-external-color-hover: var(--color-l-green-20);
+  --link-external-color-hover: var(--color-l-green-30);
   --link-external-decoration-color-hover: color-mix(in srgb, var(--link-external-color-hover) var(--link-decoration-opacity), transparent);
   /* Properties | Metadata */
   --metadata-background: color-mix(in srgb, var(--editor-bg-color) 50%, var(--background-primary-alt));
@@ -2187,8 +2187,8 @@ body.is-mobile {
   --text-selection: var(--color-d-alpha-gray);
   --text-highlight-bg-rgb: var(--color-yellow-rgb);
   --text-highlight-bg: var(--color-d-alpha-yellow);
-  --text-accent: var(--color-accent);
-  --text-accent-hover: var(--color-accent-2);
+  --text-accent: hsl(var(--accent-h), var(--accent-s), 60%);
+  --text-accent-hover: hsl(var(--accent-h), var(--accent-s), 68%);
   --text-selection-theme-text-color: color-mix(in srgb, currentColor 70%, white);
   --text-selection-theme-bg: color-mix(in srgb, var(--color-d-gray-50) 30%, transparent);
   /* Icon Colors */

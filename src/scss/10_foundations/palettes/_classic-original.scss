@@ -1435,15 +1435,18 @@ body {
     --link-unresolved-color-hover: var(--color-l-gray-70);
     --link-unresolved-decoration-color-hover: color-mix(in srgb, var(--link-unresolved-color-hover) var(--link-decoration-opacity), transparent);
 
-    --link-color: var(--color-l-yellow-30);
+    // Deep honey: yellow-30 (2.3:1) and yellow-40 (3.4:1) are too light to read on
+    // parchment. 4.6:1. Hover brightens to the old honey. See contrast.toml.
+    --link-color: hsla(38, 95%, 31%, 1);
     --link-decoration-color: color-mix(in srgb, var(--link-color) var(--link-decoration-opacity), transparent);
-    --link-color-hover: var(--color-l-yellow-20);
+    --link-color-hover: var(--color-l-yellow-30);
     --link-decoration-color-hover: color-mix(in srgb, var(--link-color-hover) var(--link-decoration-opacity), transparent);
 
 
-    --link-external-color: var(--color-l-green-30);
+    // green-30 is 3.4:1 on parchment; green-40 is 4.9:1.
+    --link-external-color: var(--color-l-green-40);
     --link-external-decoration-color: color-mix(in srgb, var(--link-external-color) var(--link-decoration-opacity), transparent);
-    --link-external-color-hover: var(--color-l-green-20);
+    --link-external-color-hover: var(--color-l-green-30);
     --link-external-decoration-color-hover: color-mix(in srgb, var(--link-external-color-hover) var(--link-decoration-opacity), transparent);
 
     /* Properties | Metadata */
@@ -1855,8 +1858,10 @@ body {
     --text-highlight-bg-rgb: var(--color-yellow-rgb);
     --text-highlight-bg: var(--color-d-alpha-yellow);
 
-    --text-accent: var(--color-accent);
-    --text-accent-hover: var(--color-accent-2);
+    // The dark accent (24% lightness) is a fill colour; as text on cocoa it was 1.5:1.
+    // Same hue and saturation, lifted to sit between text-muted and text-normal. 5.6:1.
+    --text-accent: hsl(var(--accent-h), var(--accent-s), 60%);
+    --text-accent-hover: hsl(var(--accent-h), var(--accent-s), 68%);
 
     --text-selection-theme-text-color: color-mix(in srgb, currentColor 70%, white);
     --text-selection-theme-bg: color-mix(in srgb, var(--color-d-gray-50) 30%, transparent);
