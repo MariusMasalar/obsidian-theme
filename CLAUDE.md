@@ -31,7 +31,7 @@ Obsidian does not need to be restarted — it picks up CSS changes live.
 Note: `OBSIDIAN_PATH` must be exported *before* grunt starts — the copy destination is
 evaluated at startup, so `grunt-env` loading it mid-run is too late.
 
-PATH note: node@22 is keg-only. Ensure it's in `~/.zshrc` (it is, as of initial setup):
+PATH note: node@22 is keg-only. Ensure it's in `~/.zshrc`:
 ```
 export PATH="/opt/homebrew/opt/node@22/bin:$PATH"
 ```
@@ -46,16 +46,13 @@ src/scss/
   30_components/           ← color inputs, progress bars, etc.
 ```
 
-## User preferences
-- Font: SN Pro (custom, not bundled with theme)
-- Appreciates the "whimsy" of Primary — don't strip personality when fixing bugs
-- Minimal plugin philosophy — avoid adding complexity
-- Tone should be lively but wise; approachable and friendly.
+## Font
+SN Pro (custom, not bundled with the theme).
 
 ## Auditing against a new Obsidian version
 Obsidian's live stylesheet and JS are inside `/Applications/Obsidian.app/Contents/Resources/obsidian.asar`, a plain asar (uint32 header size at byte 12, JSON header from byte 16, file data at 8 + uint32@4). A ~10-line node script extracts `app.css` and `app.js`; diff the theme's `var(--…)` references and compiled selectors against them to find dead selectors and undefined variables. This beats the changelog, which rarely names classes.
 - Some classes are built from templates (`Ka(side, "mod-{side}-split")` emits both `mod-primary-split` and `mod-left-split`), so a missing literal isn't proof a class is dead.
-- `grep` in this shell is ugrep (chokes on `{0,200}`); use `/usr/bin/grep`, and remember BSD grep reads `\s` as a literal `s`.
+- BSD grep (`/usr/bin/grep`) reads `\s` as a literal `s`.
 - Last full audit: Nov 2 2026, against Obsidian 1.15.0.
 
 ## Git setup
